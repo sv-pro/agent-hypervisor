@@ -1,0 +1,4 @@
+{
+  "name": "read-and-draft",
+  "tools": ["read_file", "write_file"]
+}
