@@ -1,0 +1,13 @@
+{
+  "name": "agent-hypervisor-labs",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Small, runnable experiments in governing what an AI agent's world contains",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test labs/*/test.mjs",
+    "lab:01": "node labs/01-absent-tool/demo.mjs"
+  },
+  "license": "MIT"
+}
