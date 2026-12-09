@@ -1,5 +1,10 @@
 # Agent Hypervisor
 
+> **Moved.** The labs now live in [missionbound-labs/labs](https://github.com/missionbound-labs/labs).
+> This repository is archived and kept read-only. Start with
+> [Lab 01](https://github.com/missionbound-labs/labs/tree/main/labs/01-absent-tool): give its
+> agent prompt to your coding agent and it does the rest.
+
 > We do not make agents safe. We make the world they live in safe.
 
 An AI agent can only misuse what exists in its world. Most guardrails try to catch a bad
